@@ -1,0 +1,89 @@
+@use '../abstracts/variables' as *;
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown--disabled {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.dropdown-trigger {
+    display: inline-flex;
+}
+
+.dropdown-menu {
+    position: absolute;
+    z-index: $z-index-topbar;
+    min-width: 12rem;
+    padding: 0.25rem;
+    border: 1px solid var(--topbar-border-color, #e5e7eb);
+    border-radius: $border-radius-md;
+    background: $white-color;
+    box-shadow: $shadow-md;
+
+    &--bottom-end {
+        top: calc(100% + 0.25rem);
+        right: 0;
+    }
+
+    &--bottom-start {
+        top: calc(100% + 0.25rem);
+        left: 0;
+    }
+
+    &--top-end {
+        bottom: calc(100% + 0.25rem);
+        right: 0;
+    }
+
+    &--top-start {
+        bottom: calc(100% + 0.25rem);
+        left: 0;
+    }
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-radius: $border-radius-sm;
+    background: transparent;
+    font-size: 0.875rem;
+    color: var(--primary-color, #{$primary-color});
+    text-align: left;
+    cursor: pointer;
+    transition: background $transition-base, color $transition-base;
+
+    &:hover:not(:disabled):not(.dropdown-item--disabled) {
+        background: #f3f4f6;
+    }
+
+    &--disabled,
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.dropdown-divider {
+    height: 1px;
+    margin: 0.25rem 0;
+    background: var(--topbar-border-color, #e5e7eb);
+}
+
+.dropdown-fade-enter-active,
+.dropdown-fade-leave-active {
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.dropdown-fade-enter-from,
+.dropdown-fade-leave-to {
+    opacity: 0;
+    transform: translateY(-4px);
+}

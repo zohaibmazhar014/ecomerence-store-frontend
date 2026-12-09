@@ -1,0 +1,23 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.admin-layout{
+    .main-content {
+        margin-left: $sidebar-width;
+        margin-top: calc($topbar-height + 30px);
+        padding: 5px 20px 20px 5px;
+        transition: margin-left 0.3s ease-in-out;
+    }
+    &.expanded{
+        .main-content{
+            margin-left: $sidebar-collapse-width;
+        }
+        .topbar-container{
+            left: $sidebar-collapse-width;
+            width: calc(100% - $sidebar-collapse-width);
+        }
+        .sidebar-container{
+            width: $sidebar-collapse-width;
+        }
+    }
+}

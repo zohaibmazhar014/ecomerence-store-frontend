@@ -1,0 +1,255 @@
+/* ZH Sports — cricket storefront brand */
+:root {
+  --zh-ink: #071a14;
+  --zh-pitch: #0f3d2e;
+  --zh-leaf: #1a6b45;
+  --zh-lime: #c6e84a;
+  --zh-gold: #d4a017;
+  --zh-sand: #f3efe6;
+  --zh-cream: #faf8f4;
+  --zh-surface: #ffffff;
+  --zh-muted: #5c6b63;
+  --zh-line: rgba(15, 61, 46, 0.12);
+  --zh-shadow: 0 18px 50px rgba(7, 26, 20, 0.12);
+  --zh-radius: 14px;
+  --zh-font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --zh-font-body: "Manrope", system-ui, sans-serif;
+  --zh-max: 1180px;
+}
+
+.storefront {
+  font-family: var(--zh-font-body);
+  color: var(--zh-ink);
+  background: var(--zh-cream);
+  min-height: 100vh;
+}
+
+.storefront a {
+  color: inherit;
+}
+
+.storefront .btn-primary {
+  background: var(--zh-pitch) !important;
+  border-color: var(--zh-pitch) !important;
+  color: #fff !important;
+}
+
+.storefront .btn-primary:hover:not(:disabled) {
+  background: var(--zh-leaf) !important;
+  border-color: var(--zh-leaf) !important;
+}
+
+.storefront .btn-secondary {
+  background: transparent !important;
+  border: 1.5px solid var(--zh-pitch) !important;
+  color: var(--zh-pitch) !important;
+}
+
+.storefront .btn-secondary:hover:not(:disabled) {
+  background: rgba(15, 61, 46, 0.06) !important;
+}
+
+/* Header */
+.zh-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background: rgba(250, 248, 244, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--zh-line);
+}
+
+.zh-header.is-home {
+  background: linear-gradient(180deg, rgba(7, 26, 20, 0.72), rgba(7, 26, 20, 0.18));
+  border-bottom-color: transparent;
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+.zh-header-inner {
+  max-width: var(--zh-max);
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.zh-brand {
+  display: inline-flex;
+  flex-direction: column;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.zh-brand-mark {
+  font-family: var(--zh-font-display);
+  font-weight: 700;
+  font-size: 1.65rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.zh-brand-sub {
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-top: 0.15rem;
+}
+
+.zh-header.is-home .zh-brand-sub {
+  color: var(--zh-lime);
+  opacity: 1;
+}
+
+.zh-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.zh-nav a,
+.zh-nav .zh-link-btn {
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: inherit;
+  padding: 0;
+  opacity: 0.88;
+}
+
+.zh-nav a:hover,
+.zh-nav .zh-link-btn:hover {
+  opacity: 1;
+}
+
+.zh-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  background: var(--zh-pitch);
+  color: #fff !important;
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+  opacity: 1 !important;
+}
+
+.zh-header.is-home .zh-cart-btn {
+  background: var(--zh-lime);
+  color: var(--zh-ink) !important;
+}
+
+.zh-cart-count {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  display: inline-grid;
+  place-items: center;
+  font-size: 0.7rem;
+  padding: 0 0.3rem;
+}
+
+.zh-header.is-home .zh-cart-count {
+  background: rgba(7, 26, 20, 0.15);
+}
+
+.zh-main {
+  min-height: calc(100vh - 180px);
+}
+
+.zh-main.has-pad {
+  padding: 1.75rem 1.5rem 3rem;
+}
+
+.zh-main-inner {
+  max-width: var(--zh-max);
+  margin: 0 auto;
+}
+
+/* Footer */
+.zh-footer {
+  background: var(--zh-ink);
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: auto;
+}
+
+.zh-footer-inner {
+  max-width: var(--zh-max);
+  margin: 0 auto;
+  padding: 3rem 1.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.zh-footer h4 {
+  margin: 0 0 0.85rem;
+  font-family: var(--zh-font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.zh-footer p,
+.zh-footer a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.zh-footer a:hover {
+  color: var(--zh-lime);
+}
+
+.zh-footer-brand .zh-brand-mark {
+  color: #fff;
+  font-size: 1.8rem;
+}
+
+.zh-footer-brand .zh-brand-sub {
+  color: var(--zh-lime);
+  opacity: 1;
+  margin-bottom: 0.85rem;
+  display: block;
+}
+
+.zh-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  max-width: var(--zh-max);
+  margin: 0 auto;
+  padding: 1rem 1.5rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 900px) {
+  .zh-footer-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .zh-footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .zh-nav {
+    gap: 0.75rem;
+  }
+}

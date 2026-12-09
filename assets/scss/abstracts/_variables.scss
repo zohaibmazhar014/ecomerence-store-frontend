@@ -1,0 +1,209 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-Light.ttf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-SemiBold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-ExtraBold.ttf');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('~/assets/fonts/Inter/Inter_18pt-Black.ttf');
+    font-weight: 900;
+}
+
+$font-family-base: 'Inter';
+$font-size-base: 1rem;
+$line-height-base: 1.5;
+
+$transition-base: 0.2s ease;
+
+$sidebar-width: 18rem;
+$topbar-height: 3.6rem;
+$content-max-width: 72rem;
+
+$z-index-sidebar: 100;
+$z-index-topbar: 110;
+$z-index-modal: 1000;
+
+$shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+$border-radius-sm: 6px;
+$border-radius-md: 12px;
+$border-radius-lg: 18px;
+$border-radius-xl: 18px;
+
+$sidebar-collapse-width: 6.5rem;
+
+$bg-color: #f6f8fc;
+$primary-color: #334152;
+$secondary-color: #728092;
+$accent-color: #2563eb;
+$accent-hover: #4338CA;
+$accent-light: #E0E7FF;
+$accent-gradient : linear-gradient(90deg,
+    #1d4ed8,
+    #3b82f6);
+$sidebar-color: #ffffff;
+$topbar-color: #ffffff;
+$white-color: #ffffff;
+
+$heading-color: #111827;
+$text-muted: #6b7280;
+
+$border-color: #e5e7eb;
+$border-color-1: #dbe3ef;
+
+$dark-bg-color: #0A1221; // main app background (deep slate)
+$dark-primary-color: #e2e8f0; // main text / primary content
+$dark-secondary-color: #94a3b8; // secondary text
+$dark-accent-color: #6366f1; // accent primary
+$dark-accent-hover: #818cf8; // hover state
+$dark-accent-light: #1e1b4b; // accent background glow
+
+$dark-sidebar-color: #111827; // sidebar surface
+$dark-topbar-color: #111827; // topbar surface
+
+$dark-white-color: #ffffff; // pure white (for highlights/icons)
+
+$dark-heading-color: #f8fafc; // headings
+$dark-text-muted: #9ca3af; // muted text
+
+$dark-border-color: #19212F;
+
+:root {
+    --bg-color: #{$bg-color};
+    --theme-bg-color : #{$dark-bg-color};
+
+    --primary-color: #{$primary-color};
+    --secondary-color: #{$secondary-color};
+
+    --heading-color: #{$heading-color};
+
+    --accent-color: #{$accent-color};
+    --accent-hover-color: #{$accent-hover};
+
+    --sidebar-bg-color: #{$sidebar-color};
+    --sidebar-border-color: #{$border-color};
+    --sidebar-text-color: #{$primary-color};
+    --sidebar-link-color: #{$primary-color};
+    --sidebar-link-active-bg-color: #{$accent-gradient};
+    --sidebar-link-active-text-color: #{$white-color};
+
+    --topbar-bg-color: #{$topbar-color};
+    --topbar-border-color: #{$border-color};
+    --topbar-text-color: #{$primary-color};
+
+    --pageheader-bg-color: #{$white-color};
+    --pageheader-border-color: #{$border-color};
+
+    --card-bg-color: #{$white-color};
+    --card-border-color: #{$border-color};
+
+    --table-bg-color: #ffffff;
+    --table-border-color: #{$border-color};
+    --table-header-bg-color: #f8fafc;
+    --table-hover-bg-color: #F9FAFB;
+    --table-body-border-color: #f1f5f9;
+    --table-body-hover-bg-color: #f9fafb;
+
+    --input-bg-color: #{$white-color};
+    --input-border-color: #{$border-color-1};
+    --input-text-color: #{$heading-color};
+    --input-placeholder-color: #{$text-muted};
+    --input-hover-border-color: #{$accent-color};
+    --input-focus-border-color: #{$accent-color};
+}
+
+
+.dark {
+    --bg-color: #{$dark-bg-color};
+    --theme-bg-color : #{$bg-color};
+
+    --primary-color: #{$dark-primary-color};
+    --secondary-color: #{$dark-secondary-color};
+
+    --heading-color: #{$dark-heading-color};
+    --accent-color: #{$dark-accent-color};
+
+    --sidebar-bg-color: #{$dark-sidebar-color};
+    --sidebar-border-color: #{$dark-border-color};
+    --sidebar-text-color: #{$dark-primary-color};
+    --sidebar-link-color: #{$dark-primary-color};
+    --sidebar-link-active-bg-color: #{$dark-accent-color};
+    --sidebar-link-active-text-color: #{$dark-white-color};
+
+    --topbar-bg-color: #{$dark-topbar-color};
+    --topbar-border-color: #{$dark-border-color};
+    --topbar-text-color: #{$dark-primary-color};
+
+    --pageheader-bg-color: #{$dark-white-color};
+    --pageheader-border-color: #{$dark-border-color};
+
+    --card-bg-color: #101927;
+    --card-border-color: #{$dark-border-color};
+
+    --table-bg-color: #ffffff;
+    --table-border-color: #{$dark-border-color};
+    --table-header-bg-color: #f8fafc;
+    --table-hover-bg-color: #F9FAFB;
+    --table-body-border-color: #f1f5f9;
+    --table-body-hover-bg-color: #f9fafb;
+}
+
+/* Overlay animation */
+.theme-overlay {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background: var(--theme-bg-color);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.theme-overlay.active {
+    animation: spread 0.8s ease-out forwards;
+}
+
+@keyframes spread {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(150);
+        opacity: 1;
+    }
+}
